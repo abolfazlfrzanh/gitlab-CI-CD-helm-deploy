@@ -1,4 +1,4 @@
-# gitlab-CI-CD-helm-deploy
+# gitlab-CI-CD-Kubernetes-helm-deploy
 json app ci/cd with gitlab and deploy with helm...
 
 ## Features
